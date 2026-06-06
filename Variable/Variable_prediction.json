@@ -1,0 +1,2498 @@
+[
+  {
+    "image_id": 145,
+    "image_filename": "Image_145.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      56.79422736167908,
+      98.33866909146309,
+      891.6915249824524,
+      604.3755229115486
+    ],
+    "score": 0.8153685927391052,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      984,
+      787
+    ],
+    "normalized_bbox": [
+      0.5108129978179932,
+      0.508928120136261,
+      0.9061905741691589,
+      0.767948567867279
+    ]
+  },
+  {
+    "image_id": 130,
+    "image_filename": "Image_130.jpg",
+    "category_id": -1,
+    "category_name": "electronic device",
+    "bbox": [
+      209.171142578125,
+      36.420814990997314,
+      920.2073669433594,
+      679.0251588821411
+    ],
+    "score": 0.41704732179641724,
+    "prompt_used": "electronic device .",
+    "image_dimensions": [
+      1280,
+      720
+    ],
+    "normalized_bbox": [
+      0.5228709578514099,
+      0.5221297144889832,
+      0.7189120054244995,
+      0.9430904984474182
+    ]
+  },
+  {
+    "image_id": 130,
+    "image_filename": "Image_130.jpg",
+    "category_id": -1,
+    "category_name": "electronic device",
+    "bbox": [
+      210.46096801757812,
+      37.87716865539551,
+      918.3274841308594,
+      572.1648359298706
+    ],
+    "score": 0.3819672167301178,
+    "prompt_used": "electronic device .",
+    "image_dimensions": [
+      1280,
+      720
+    ],
+    "normalized_bbox": [
+      0.5231443047523499,
+      0.449943870306015,
+      0.7174433469772339,
+      0.7946733832359314
+    ]
+  },
+  {
+    "image_id": 91,
+    "image_filename": "Image_91.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      1296.3223177939653,
+      686.4411351233721,
+      327.86571606993675,
+      427.23855182528496
+    ],
+    "score": 0.7139442563056946,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      3500,
+      1679
+    ],
+    "normalized_bbox": [
+      0.4172157645225525,
+      0.5360693335533142,
+      0.09367591887712479,
+      0.2544601261615753
+    ]
+  },
+  {
+    "image_id": 91,
+    "image_filename": "Image_91.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      2.747476100921631,
+      1.1613342463970184,
+      2665.592759847641,
+      1408.0980337262154
+    ],
+    "score": 0.721769392490387,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      3500,
+      1679
+    ],
+    "normalized_bbox": [
+      0.38158395886421204,
+      0.4200180768966675,
+      0.7615979313850403,
+      0.8386527895927429
+    ]
+  },
+  {
+    "image_id": 39,
+    "image_filename": "Image_39.jpeg",
+    "category_id": -1,
+    "category_name": "container",
+    "bbox": [
+      322.66519117355347,
+      198.8704628944397,
+      1599.0610027313232,
+      5178.078373908997
+    ],
+    "score": 0.6665765047073364,
+    "prompt_used": "container .",
+    "image_dimensions": [
+      2232,
+      5488
+    ],
+    "normalized_bbox": [
+      0.5027758479118347,
+      0.5080010294914246,
+      0.7164251804351807,
+      0.9435274004936218
+    ]
+  },
+  {
+    "image_id": 181,
+    "image_filename": "Image_181.jpeg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      200.39360225200653,
+      1324.8038291931152,
+      905.1012396812439,
+      1572.0866918563843
+    ],
+    "score": 0.5360077023506165,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      3000,
+      3000
+    ],
+    "normalized_bbox": [
+      0.21764807403087616,
+      0.7036157250404358,
+      0.3017004132270813,
+      0.5240288972854614
+    ]
+  },
+  {
+    "image_id": 181,
+    "image_filename": "Image_181.jpeg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      615.3445243835449,
+      1042.1828627586365,
+      746.5140223503113,
+      1148.6417055130005
+    ],
+    "score": 0.496901273727417,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      3000,
+      3000
+    ],
+    "normalized_bbox": [
+      0.3295338451862335,
+      0.5388345718383789,
+      0.24883800745010376,
+      0.3828805685043335
+    ]
+  },
+  {
+    "image_id": 181,
+    "image_filename": "Image_181.jpeg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      736.1013293266296,
+      1291.066199541092,
+      1636.772632598877,
+      1335.9012007713318
+    ],
+    "score": 0.46668848395347595,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      3000,
+      3000
+    ],
+    "normalized_bbox": [
+      0.5181625485420227,
+      0.6530055999755859,
+      0.545590877532959,
+      0.4453004002571106
+    ]
+  },
+  {
+    "image_id": 181,
+    "image_filename": "Image_181.jpeg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      1818.7125474214554,
+      1302.9398024082184,
+      922.3831593990326,
+      1479.1662096977234
+    ],
+    "score": 0.5240061283111572,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      3000,
+      3000
+    ],
+    "normalized_bbox": [
+      0.7599680423736572,
+      0.6808409690856934,
+      0.30746105313301086,
+      0.49305540323257446
+    ]
+  },
+  {
+    "image_id": 181,
+    "image_filename": "Image_181.jpeg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      1752.4864599108696,
+      981.3138395547867,
+      673.2328087091446,
+      1028.1794965267181
+    ],
+    "score": 0.5132253766059875,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      3000,
+      3000
+    ],
+    "normalized_bbox": [
+      0.696367621421814,
+      0.4984678626060486,
+      0.22441093623638153,
+      0.3427264988422394
+    ]
+  },
+  {
+    "image_id": 16,
+    "image_filename": "Image_16.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      149.96701049804688,
+      120.99889233708382,
+      801.0958862304688,
+      425.94380009174347
+    ],
+    "score": 0.9141045808792114,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1024,
+      683
+    ],
+    "normalized_bbox": [
+      0.53761225938797,
+      0.48897626996040344,
+      0.7823202013969421,
+      0.6236366033554077
+    ]
+  },
+  {
+    "image_id": 149,
+    "image_filename": "Image_149.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      17.67999267578125,
+      275.1325149536133,
+      924.6331787109375,
+      321.4837188720703
+    ],
+    "score": 0.8114603757858276,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1024,
+      768
+    ],
+    "normalized_bbox": [
+      0.4687466621398926,
+      0.5675447583198547,
+      0.9029620885848999,
+      0.41859859228134155
+    ]
+  },
+  {
+    "image_id": 5,
+    "image_filename": "Image_5.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      1.304071307182312,
+      93.13662832975388,
+      574.4759111404419,
+      637.8670128583908
+    ],
+    "score": 0.7817142009735107,
+    "prompt_used": "human .",
+    "image_dimensions": [
+      577,
+      734
+    ],
+    "normalized_bbox": [
+      0.5000728368759155,
+      0.5614034533500671,
+      0.9956254959106445,
+      0.869028627872467
+    ]
+  },
+  {
+    "image_id": 81,
+    "image_filename": "Image_81.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      132.51553773880005,
+      90.61048305034637,
+      1042.5978899002075,
+      691.1286704540253
+    ],
+    "score": 0.8623377084732056,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1200,
+      796
+    ],
+    "normalized_bbox": [
+      0.5448454022407532,
+      0.5479583144187927,
+      0.8688315749168396,
+      0.8682520985603333
+    ]
+  },
+  {
+    "image_id": 50,
+    "image_filename": "Image_50.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      17.310506105422974,
+      35.74560725688934,
+      173.3434557914734,
+      159.40876293182373
+    ],
+    "score": 0.4289630353450775,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      200,
+      268
+    ],
+    "normalized_bbox": [
+      0.5199111700057983,
+      0.43078354001045227,
+      0.8667172789573669,
+      0.59480881690979
+    ]
+  },
+  {
+    "image_id": 99,
+    "image_filename": "Image_99.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      91.38470649719238,
+      44.507138431072235,
+      408.5961985588074,
+      182.16167390346527
+    ],
+    "score": 0.3914802372455597,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      540,
+      250
+    ],
+    "normalized_bbox": [
+      0.5475607514381409,
+      0.5423519015312195,
+      0.7566596269607544,
+      0.7286466956138611
+    ]
+  },
+  {
+    "image_id": 99,
+    "image_filename": "Image_99.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      196.10392827540636,
+      75.70505328476429,
+      27.42187701165676,
+      35.38064286112785
+    ],
+    "score": 0.37900057435035706,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      540,
+      250
+    ],
+    "normalized_bbox": [
+      0.38854604959487915,
+      0.37358149886131287,
+      0.0507812537252903,
+      0.1415225714445114
+    ]
+  },
+  {
+    "image_id": 99,
+    "image_filename": "Image_99.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      48.556662797927856,
+      43.25356334447861,
+      452.3343801498413,
+      184.08595025539398
+    ],
+    "score": 0.36420127749443054,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      540,
+      250
+    ],
+    "normalized_bbox": [
+      0.5087478756904602,
+      0.5411861538887024,
+      0.8376562595367432,
+      0.7363438010215759
+    ]
+  },
+  {
+    "image_id": 47,
+    "image_filename": "Image_47.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      441.9563040137291,
+      127.44219243526459,
+      998.1219518184662,
+      772.000063419342
+    ],
+    "score": 0.8839133977890015,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      1505,
+      1003
+    ],
+    "normalized_bbox": [
+      0.6252606511116028,
+      0.5119065046310425,
+      0.6632039546966553,
+      0.769690990447998
+    ]
+  },
+  {
+    "image_id": 172,
+    "image_filename": "Image_172.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      142.19232559204102,
+      353.3784866333008,
+      1637.2834396362305,
+      590.2382659912109
+    ],
+    "score": 0.9001702070236206,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1920,
+      1280
+    ],
+    "normalized_bbox": [
+      0.500434398651123,
+      0.506638765335083,
+      0.8527517914772034,
+      0.46112364530563354
+    ]
+  },
+  {
+    "image_id": 41,
+    "image_filename": "Image_41.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      44.42760467529297,
+      61.981263279914856,
+      959.0364074707031,
+      879.5428062677383
+    ],
+    "score": 0.7743625640869141,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      1280,
+      1118
+    ],
+    "normalized_bbox": [
+      0.40933266282081604,
+      0.4487948715686798,
+      0.7492471933364868,
+      0.7867109179496765
+    ]
+  },
+  {
+    "image_id": 165,
+    "image_filename": "Image_165.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      210.30567169189453,
+      71.24640417098999,
+      1485.7162857055664,
+      924.0335092544556
+    ],
+    "score": 0.8396761417388916,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1920,
+      1048
+    ],
+    "normalized_bbox": [
+      0.49643948674201965,
+      0.5088388919830322,
+      0.7738105654716492,
+      0.8817113637924194
+    ]
+  },
+  {
+    "image_id": 92,
+    "image_filename": "Image_92.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      58.956146240234375,
+      360.64603328704834,
+      1241.9879913330078,
+      835.7020854949951
+    ],
+    "score": 0.8606970310211182,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1600,
+      1200
+    ],
+    "normalized_bbox": [
+      0.4249688386917114,
+      0.6487475633621216,
+      0.7762424945831299,
+      0.6964184045791626
+    ]
+  },
+  {
+    "image_id": 162,
+    "image_filename": "Image_162.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      87.36222982406616,
+      81.53367042541504,
+      899.0991353988647,
+      598.9611625671387
+    ],
+    "score": 0.8592097163200378,
+    "prompt_used": "vehicle . human .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.4474264979362488,
+      0.47626781463623047,
+      0.749249279499054,
+      0.7487014532089233
+    ]
+  },
+  {
+    "image_id": 162,
+    "image_filename": "Image_162.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      692.2018736600876,
+      287.0951622724533,
+      43.51893067359924,
+      74.85938668251038
+    ],
+    "score": 0.3914405107498169,
+    "prompt_used": "vehicle . human .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.594967782497406,
+      0.4056560695171356,
+      0.0362657755613327,
+      0.09357423335313797
+    ]
+  },
+  {
+    "image_id": 162,
+    "image_filename": "Image_162.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      664.5191129297018,
+      295.04004418849945,
+      31.671441346406937,
+      41.518670320510864
+    ],
+    "score": 0.3640631139278412,
+    "prompt_used": "vehicle . human .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.5669623613357544,
+      0.3947492241859436,
+      0.026392867788672447,
+      0.05189833790063858
+    ]
+  },
+  {
+    "image_id": 13,
+    "image_filename": "Image_13.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      120.74179649353027,
+      290.1683760881424,
+      1026.0075569152832,
+      605.6901712417603
+    ],
+    "score": 0.8395434617996216,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1600,
+      1029
+    ],
+    "normalized_bbox": [
+      0.3960909843444824,
+      0.5763007402420044,
+      0.641254723072052,
+      0.5886201858520508
+    ]
+  },
+  {
+    "image_id": 18,
+    "image_filename": "Image_18.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      13.675689697265625,
+      175.6226921081543,
+      603.3247756958008,
+      247.62914657592773
+    ],
+    "score": 0.9172260165214539,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      640,
+      480
+    ],
+    "normalized_bbox": [
+      0.4927157461643219,
+      0.6238276362419128,
+      0.9426949620246887,
+      0.5158940553665161
+    ]
+  },
+  {
+    "image_id": 57,
+    "image_filename": "Image_57.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      0.9356939792633057,
+      0.8326606750488281,
+      1078.1208872795105,
+      945.7026679515839
+    ],
+    "score": 0.6616880893707275,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      1080,
+      948
+    ],
+    "normalized_bbox": [
+      0.4999964237213135,
+      0.49966666102409363,
+      0.9982600808143616,
+      0.9975766539573669
+    ]
+  },
+  {
+    "image_id": 143,
+    "image_filename": "Image_143.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      82.62314796447754,
+      263.45427334308624,
+      1460.4596138000488,
+      498.2794225215912
+    ],
+    "score": 0.8419249057769775,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1600,
+      1000
+    ],
+    "normalized_bbox": [
+      0.5080330967903137,
+      0.5125939846038818,
+      0.9127872586250305,
+      0.4982794225215912
+    ]
+  },
+  {
+    "image_id": 159,
+    "image_filename": "Image_159.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      168.9647674560547,
+      342.72497177124023,
+      1610.0990295410156,
+      1236.1439895629883
+    ],
+    "score": 0.7597019076347351,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      2560,
+      1920
+    ],
+    "normalized_bbox": [
+      0.380474328994751,
+      0.5004150867462158,
+      0.6289449334144592,
+      0.6438249945640564
+    ]
+  },
+  {
+    "image_id": 159,
+    "image_filename": "Image_159.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      1019.5901489257812,
+      488.69882583618164,
+      1149.0487670898438,
+      1082.047462463379
+    ],
+    "score": 0.6592645049095154,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      2560,
+      1920
+    ],
+    "normalized_bbox": [
+      0.6227009892463684,
+      0.5363138318061829,
+      0.4488471746444702,
+      0.5635663866996765
+    ]
+  },
+  {
+    "image_id": 142,
+    "image_filename": "Image_142.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      77.707763671875,
+      158.67819046974182,
+      869.260498046875,
+      276.0369802713394
+    ],
+    "score": 0.7978166341781616,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1024,
+      683
+    ],
+    "normalized_bbox": [
+      0.5003300905227661,
+      0.4344021677970886,
+      0.8488872051239014,
+      0.4041537046432495
+    ]
+  },
+  {
+    "image_id": 77,
+    "image_filename": "Image_77.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      106.39241337776184,
+      531.7318435907364,
+      1137.982428073883,
+      710.9890248775482
+    ],
+    "score": 0.7271302342414856,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1500,
+      1412
+    ],
+    "normalized_bbox": [
+      0.45025575160980225,
+      0.6283472776412964,
+      0.7586549520492554,
+      0.5035333037376404
+    ]
+  },
+  {
+    "image_id": 77,
+    "image_filename": "Image_77.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      1189.1107186675072,
+      543.208961546421,
+      310.33332645893097,
+      504.46065652370453
+    ],
+    "score": 0.45406532287597656,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1500,
+      1412
+    ],
+    "normalized_bbox": [
+      0.8961849212646484,
+      0.563342273235321,
+      0.20688888430595398,
+      0.35726675391197205
+    ]
+  },
+  {
+    "image_id": 77,
+    "image_filename": "Image_77.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      797.4306643009186,
+      1118.1502093672752,
+      701.9451856613159,
+      292.62508976459503
+    ],
+    "score": 0.43444886803627014,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1500,
+      1412
+    ],
+    "normalized_bbox": [
+      0.765602171421051,
+      0.8955118656158447,
+      0.46796345710754395,
+      0.20724156498908997
+    ]
+  },
+  {
+    "image_id": 77,
+    "image_filename": "Image_77.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      1382.0200581103563,
+      762.2944746613503,
+      117.69699677824974,
+      412.31161057949066
+    ],
+    "score": 0.38567227125167847,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1500,
+      1412
+    ],
+    "normalized_bbox": [
+      0.9605790376663208,
+      0.6858713030815125,
+      0.07846466451883316,
+      0.29200538992881775
+    ]
+  },
+  {
+    "image_id": 15,
+    "image_filename": "Image_15.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      308.3507537841797,
+      510.3193724155426,
+      1302.0548629760742,
+      406.71650648117065
+    ],
+    "score": 0.8938867449760437,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1920,
+      1080
+    ],
+    "normalized_bbox": [
+      0.4996761381626129,
+      0.6608126163482666,
+      0.6781535744667053,
+      0.3765893578529358
+    ]
+  },
+  {
+    "image_id": 19,
+    "image_filename": "Image_19.jpeg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      287.30842381715775,
+      215.3688371181488,
+      1468.6294668912888,
+      698.6775994300842
+    ],
+    "score": 0.9164495468139648,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1910,
+      1000
+    ],
+    "normalized_bbox": [
+      0.5348812341690063,
+      0.5647076368331909,
+      0.7689159512519836,
+      0.6986775994300842
+    ]
+  },
+  {
+    "image_id": 7,
+    "image_filename": "Image_7.png",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      3.1849662959575653,
+      3.9231055676937103,
+      728.6451378464699,
+      1164.360658943653
+    ],
+    "score": 0.7297552227973938,
+    "prompt_used": "human .",
+    "image_dimensions": [
+      735,
+      1173
+    ],
+    "normalized_bbox": [
+      0.5000102519989014,
+      0.499661922454834,
+      0.9913539290428162,
+      0.9926348328590393
+    ]
+  },
+  {
+    "image_id": 53,
+    "image_filename": "Image_53.png",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      85.87615013122559,
+      124.69409942626953,
+      812.7096748352051,
+      979.9143981933594
+    ],
+    "score": 0.6559906005859375,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      960,
+      1280
+    ],
+    "normalized_bbox": [
+      0.5127406120300293,
+      0.4801963269710541,
+      0.8465725779533386,
+      0.765558123588562
+    ]
+  },
+  {
+    "image_id": 74,
+    "image_filename": "Image_74.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      35.623998284339905,
+      430.28499287366867,
+      1293.8834434747696,
+      628.157626748085
+    ],
+    "score": 0.6412889957427979,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1353,
+      1353
+    ],
+    "normalized_bbox": [
+      0.504483163356781,
+      0.5501580238342285,
+      0.956307053565979,
+      0.4642702341079712
+    ]
+  },
+  {
+    "image_id": 74,
+    "image_filename": "Image_74.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      0.7568188346922398,
+      703.4633613824844,
+      49.47189838439226,
+      368.4609389305115
+    ],
+    "score": 0.37934714555740356,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1353,
+      1353
+    ],
+    "normalized_bbox": [
+      0.018841661512851715,
+      0.6560930013656616,
+      0.03656459599733353,
+      0.27232885360717773
+    ]
+  },
+  {
+    "image_id": 89,
+    "image_filename": "Image_89.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      13.129539489746094,
+      23.123480319976807,
+      613.9688873291016,
+      396.78234791755676
+    ],
+    "score": 0.8650436997413635,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      640,
+      437
+    ],
+    "normalized_bbox": [
+      0.5001780986785889,
+      0.5068985223770142,
+      0.9593263864517212,
+      0.9079687595367432
+    ]
+  },
+  {
+    "image_id": 153,
+    "image_filename": "Image_153.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      2.291774868965149,
+      77.41110295057297,
+      2853.595156431198,
+      2214.9180203676224
+    ],
+    "score": 0.8829199075698853,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      3204,
+      2295
+    ],
+    "normalized_bbox": [
+      0.44603288173675537,
+      0.5162832736968994,
+      0.8906351923942566,
+      0.9651058912277222
+    ]
+  },
+  {
+    "image_id": 173,
+    "image_filename": "Image_173.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      246.58595180511475,
+      300.13121938705444,
+      2364.945134162903,
+      1236.8112902641296
+    ],
+    "score": 0.8178577423095703,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      2896,
+      1944
+    ],
+    "normalized_bbox": [
+      0.49345943331718445,
+      0.4724983870983124,
+      0.8166247010231018,
+      0.6362197995185852
+    ]
+  },
+  {
+    "image_id": 173,
+    "image_filename": "Image_173.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      0.585917517542839,
+      1040.2917834743857,
+      83.61599308252335,
+      59.36104555428028
+    ],
+    "score": 0.4594314992427826,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      2896,
+      1944
+    ],
+    "normalized_bbox": [
+      0.014638782478868961,
+      0.5503972768783569,
+      0.02887292578816414,
+      0.030535517260432243
+    ]
+  },
+  {
+    "image_id": 83,
+    "image_filename": "Image_83.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      13.651895523071289,
+      9.58955666422844,
+      1573.5516548156738,
+      922.5944519639015
+    ],
+    "score": 0.8542211651802063,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1600,
+      941
+    ],
+    "normalized_bbox": [
+      0.5002673268318176,
+      0.5004110336303711,
+      0.9834697842597961,
+      0.9804404377937317
+    ]
+  },
+  {
+    "image_id": 10,
+    "image_filename": "Image_10.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      148.88589656352997,
+      13.502797245979309,
+      408.5640596151352,
+      469.61620831489563
+    ],
+    "score": 0.5439980626106262,
+    "prompt_used": "human .",
+    "image_dimensions": [
+      726,
+      484
+    ],
+    "normalized_bbox": [
+      0.4864571988582611,
+      0.5130390524864197,
+      0.5627604126930237,
+      0.9702814221382141
+    ]
+  },
+  {
+    "image_id": 10,
+    "image_filename": "Image_10.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      57.07563301920891,
+      1.8485780954360962,
+      171.87810319662094,
+      325.06829738616943
+    ],
+    "score": 0.4438440501689911,
+    "prompt_used": "human .",
+    "image_dimensions": [
+      726,
+      484
+    ],
+    "normalized_bbox": [
+      0.19698992371559143,
+      0.3396337330341339,
+      0.23674669861793518,
+      0.6716287136077881
+    ]
+  },
+  {
+    "image_id": 10,
+    "image_filename": "Image_10.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      466.8635821044445,
+      99.89330494403839,
+      162.57030326128006,
+      295.07329058647156
+    ],
+    "score": 0.375215619802475,
+    "prompt_used": "human .",
+    "image_dimensions": [
+      726,
+      484
+    ],
+    "normalized_bbox": [
+      0.7550258040428162,
+      0.5112189054489136,
+      0.22392603754997253,
+      0.6096555590629578
+    ]
+  },
+  {
+    "image_id": 10,
+    "image_filename": "Image_10.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      466.4375867396593,
+      99.70212495326996,
+      163.31004390120506,
+      383.12392258644104
+    ],
+    "score": 0.36504173278808594,
+    "prompt_used": "human .",
+    "image_dimensions": [
+      726,
+      484
+    ],
+    "normalized_bbox": [
+      0.7549484968185425,
+      0.6017853021621704,
+      0.22494496405124664,
+      0.7915783524513245
+    ]
+  },
+  {
+    "image_id": 10,
+    "image_filename": "Image_10.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      0.06361126899719238,
+      76.1702538728714,
+      158.96900752186775,
+      406.8512432575226
+    ],
+    "score": 0.36444345116615295,
+    "prompt_used": "human .",
+    "image_dimensions": [
+      726,
+      484
+    ],
+    "normalized_bbox": [
+      0.10957040637731552,
+      0.5776774287223816,
+      0.2189655750989914,
+      0.8406017422676086
+    ]
+  },
+  {
+    "image_id": 183,
+    "image_filename": "Image_183.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      1521.8602180480957,
+      944.4934844970703,
+      1327.925682067871,
+      1976.4892578125
+    ],
+    "score": 0.46059760451316833,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      3200,
+      3200
+    ],
+    "normalized_bbox": [
+      0.6830697059631348,
+      0.6039806604385376,
+      0.4149767756462097,
+      0.6176528930664062
+    ]
+  },
+  {
+    "image_id": 183,
+    "image_filename": "Image_183.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      1.9686222076416016,
+      1701.5306949615479,
+      495.5263614654541,
+      1058.893871307373
+    ],
+    "score": 0.5138540863990784,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      3200,
+      3200
+    ],
+    "normalized_bbox": [
+      0.0780411884188652,
+      0.6971805095672607,
+      0.1548519879579544,
+      0.3309043347835541
+    ]
+  },
+  {
+    "image_id": 183,
+    "image_filename": "Image_183.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      2549.338150024414,
+      775.7883071899414,
+      575.6988525390625,
+      1440.1884078979492
+    ],
+    "score": 0.36723288893699646,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      3200,
+      3200
+    ],
+    "normalized_bbox": [
+      0.8866211175918579,
+      0.46746328473091125,
+      0.17990589141845703,
+      0.45005887746810913
+    ]
+  },
+  {
+    "image_id": 183,
+    "image_filename": "Image_183.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      793.2224273681641,
+      778.9817810058594,
+      929.8871994018555,
+      1456.5507888793945
+    ],
+    "score": 0.4346012771129608,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      3200,
+      3200
+    ],
+    "normalized_bbox": [
+      0.3931768834590912,
+      0.47101786732673645,
+      0.29058974981307983,
+      0.4551721215248108
+    ]
+  },
+  {
+    "image_id": 29,
+    "image_filename": "Image_29.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      634.5817744731903,
+      1.75514817237854,
+      1730.3184270858765,
+      2991.3159012794495
+    ],
+    "score": 0.8807316422462463,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      3000,
+      3000
+    ],
+    "normalized_bbox": [
+      0.49991366267204285,
+      0.4991376996040344,
+      0.5767728090286255,
+      0.9971053004264832
+    ]
+  },
+  {
+    "image_id": 154,
+    "image_filename": "Image_154.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      197.10177612304688,
+      92.94317626953125,
+      589.9973754882812,
+      871.3260498046875
+    ],
+    "score": 0.8910901546478271,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      1024,
+      1024
+    ],
+    "normalized_bbox": [
+      0.4805668592453003,
+      0.5162169933319092,
+      0.5761693120002747,
+      0.8509043455123901
+    ]
+  },
+  {
+    "image_id": 64,
+    "image_filename": "Image_64.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      98.14586341381073,
+      269.7824591398239,
+      789.5044147968292,
+      1081.8124604225159
+    ],
+    "score": 0.7712429165840149,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      900,
+      1354
+    ],
+    "normalized_bbox": [
+      0.5476645231246948,
+      0.5987361073493958,
+      0.8772271275520325,
+      0.7989752292633057
+    ]
+  },
+  {
+    "image_id": 60,
+    "image_filename": "Image_60.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      516.0557556152344,
+      230.16160011291504,
+      766.0534286499023,
+      680.1359367370605
+    ],
+    "score": 0.8352975845336914,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      1920,
+      1080
+    ],
+    "normalized_bbox": [
+      0.4682721197605133,
+      0.5279903411865234,
+      0.39898616075515747,
+      0.6297554969787598
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      349.9673545360565,
+      174.68103170394897,
+      245.28504610061646,
+      84.67133045196533
+    ],
+    "score": 0.4765932857990265,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.39384156465530396,
+      0.27127087116241455,
+      0.20440420508384705,
+      0.10583916306495667
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      237.77387738227844,
+      227.2871732711792,
+      345.1645016670227,
+      515.8851146697998
+    ],
+    "score": 0.382478266954422,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.34196344017982483,
+      0.6065371632575989,
+      0.2876370847225189,
+      0.6448563933372498
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      721.5547531843185,
+      148.4442949295044,
+      170.22562623023987,
+      375.66184997558594
+    ],
+    "score": 0.3529595136642456,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.6722229719161987,
+      0.4203440248966217,
+      0.1418546885251999,
+      0.4695773124694824
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      18.63945722579956,
+      138.9972448348999,
+      1162.152600288391,
+      636.3926410675049
+    ],
+    "score": 0.3902251720428467,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.4997631311416626,
+      0.5714919567108154,
+      0.9684605002403259,
+      0.7954908013343811
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      16.831228137016296,
+      187.06207275390625,
+      233.06955099105835,
+      455.99327087402344
+    ],
+    "score": 0.3676154315471649,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.11113833636045456,
+      0.5188233852386475,
+      0.19422462582588196,
+      0.5699915885925293
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      121.58825397491455,
+      205.6692123413086,
+      316.6325569152832,
+      484.11359786987305
+    ],
+    "score": 0.3600638508796692,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.23325377702713013,
+      0.5596575140953064,
+      0.26386046409606934,
+      0.6051419973373413
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      529.3140739202499,
+      139.14787769317627,
+      239.7057831287384,
+      359.54318046569824
+    ],
+    "score": 0.3621174991130829,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.5409724712371826,
+      0.39864933490753174,
+      0.19975481927394867,
+      0.4494289755821228
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      806.2126100063324,
+      221.5606689453125,
+      374.79010820388794,
+      553.3145904541016
+    ],
+    "score": 0.41305023431777954,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.828006386756897,
+      0.6227724552154541,
+      0.3123250901699066,
+      0.691643238067627
+    ]
+  },
+  {
+    "image_id": 184,
+    "image_filename": "Image_184.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      747.0188677310944,
+      169.24951076507568,
+      213.20432424545288,
+      91.26930236816406
+    ],
+    "score": 0.41157880425453186,
+    "prompt_used": "plant . furniture .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.7113508582115173,
+      0.26860520243644714,
+      0.17767027020454407,
+      0.11408662796020508
+    ]
+  },
+  {
+    "image_id": 58,
+    "image_filename": "Image_58.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      267.0470749139786,
+      51.58536869287491,
+      728.9306938648224,
+      746.8798906803131
+    ],
+    "score": 0.4978470206260681,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      1068,
+      801
+    ],
+    "normalized_bbox": [
+      0.5913037657737732,
+      0.5306183695793152,
+      0.6825193762779236,
+      0.9324343204498291
+    ]
+  },
+  {
+    "image_id": 58,
+    "image_filename": "Image_58.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      0.26220233738422394,
+      98.36453667283058,
+      76.98951789736748,
+      302.96173310279846
+    ],
+    "score": 0.36302727460861206,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      1068,
+      801
+    ],
+    "normalized_bbox": [
+      0.036289289593696594,
+      0.31191685795783997,
+      0.07208756357431412,
+      0.37822937965393066
+    ]
+  },
+  {
+    "image_id": 167,
+    "image_filename": "Image_167.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      25.365829467773438,
+      220.29278242588043,
+      932.9997301101685,
+      420.153156042099
+    ],
+    "score": 0.4163135290145874,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1000,
+      746
+    ],
+    "normalized_bbox": [
+      0.49186569452285767,
+      0.5769026279449463,
+      0.9329997301101685,
+      0.5632079839706421
+    ]
+  },
+  {
+    "image_id": 59,
+    "image_filename": "Image_59.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      24.97245791554451,
+      10.300517082214355,
+      311.71241372823715,
+      293.2283878326416
+    ],
+    "score": 0.4303302466869354,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      347,
+      400
+    ],
+    "normalized_bbox": [
+      0.5211200714111328,
+      0.3922867774963379,
+      0.898306667804718,
+      0.733070969581604
+    ]
+  },
+  {
+    "image_id": 174,
+    "image_filename": "Image_174.png",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      794.411584854126,
+      1409.8863716125488,
+      3968.669689178467,
+      1572.821891784668
+    ],
+    "score": 0.934287965297699,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      5184,
+      3456
+    ],
+    "normalized_bbox": [
+      0.5360236167907715,
+      0.6355026960372925,
+      0.7655612826347351,
+      0.4550989270210266
+    ]
+  },
+  {
+    "image_id": 129,
+    "image_filename": "Image_129.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      125.07196515798569,
+      6.401610374450684,
+      500.5314499139786,
+      385.25030612945557
+    ],
+    "score": 0.938813328742981,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      750,
+      400
+    ],
+    "normalized_bbox": [
+      0.5004502534866333,
+      0.49756690859794617,
+      0.6673752665519714,
+      0.9631257653236389
+    ]
+  },
+  {
+    "image_id": 17,
+    "image_filename": "Image_17.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      83.16650390625,
+      181.896463483572,
+      1105.0736236572266,
+      516.1066564917564
+    ],
+    "score": 0.8916613459587097,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1280,
+      853
+    ],
+    "normalized_bbox": [
+      0.49664321541786194,
+      0.5157676339149475,
+      0.8633387684822083,
+      0.6050488352775574
+    ]
+  },
+  {
+    "image_id": 86,
+    "image_filename": "Image_86.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      17.401492595672607,
+      59.0022549033165,
+      1151.52747631073,
+      824.1828292608261
+    ],
+    "score": 0.8912466764450073,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1200,
+      990
+    ],
+    "normalized_bbox": [
+      0.494304358959198,
+      0.47585219144821167,
+      0.9596062302589417,
+      0.8325079083442688
+    ]
+  },
+  {
+    "image_id": 52,
+    "image_filename": "Image_52.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      13.191664218902588,
+      189.2315723001957,
+      959.2274993062019,
+      565.0352309346199
+    ],
+    "score": 0.5093045830726624,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      1181,
+      1181
+    ],
+    "normalized_bbox": [
+      0.41727808117866516,
+      0.3994489312171936,
+      0.8122163414955139,
+      0.47843796014785767
+    ]
+  },
+  {
+    "image_id": 52,
+    "image_filename": "Image_52.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      484.882733695209,
+      819.031851541251,
+      233.41891349852085,
+      135.4772740378976
+    ],
+    "score": 0.43462586402893066,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      1181,
+      1181
+    ],
+    "normalized_bbox": [
+      0.5093922019004822,
+      0.7508640885353088,
+      0.1976451426744461,
+      0.11471403390169144
+    ]
+  },
+  {
+    "image_id": 52,
+    "image_filename": "Image_52.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      624.7155974954367,
+      464.83440458774567,
+      490.5785990059376,
+      435.79514503479004
+    ],
+    "score": 0.556322455406189,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      1181,
+      1181
+    ],
+    "normalized_bbox": [
+      0.7366679906845093,
+      0.5780965089797974,
+      0.41539254784584045,
+      0.3690052032470703
+    ]
+  },
+  {
+    "image_id": 136,
+    "image_filename": "Image_136.jpg",
+    "category_id": -1,
+    "category_name": "electronic device",
+    "bbox": [
+      205.9119701385498,
+      110.31384468078613,
+      791.0625457763672,
+      589.9096488952637
+    ],
+    "score": 0.4537755250930786,
+    "prompt_used": "electronic device .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.5012027025222778,
+      0.5065858364105225,
+      0.6592187881469727,
+      0.7373870611190796
+    ]
+  },
+  {
+    "image_id": 136,
+    "image_filename": "Image_136.jpg",
+    "category_id": -1,
+    "category_name": "electronic device",
+    "bbox": [
+      0.5271434783935547,
+      78.30102443695068,
+      342.5708770751953,
+      605.2859783172607
+    ],
+    "score": 0.4495234787464142,
+    "prompt_used": "electronic device .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.14317715167999268,
+      0.4761800169944763,
+      0.2854757308959961,
+      0.7566074728965759
+    ]
+  },
+  {
+    "image_id": 136,
+    "image_filename": "Image_136.jpg",
+    "category_id": -1,
+    "category_name": "electronic device",
+    "bbox": [
+      870.0673699378967,
+      76.29790306091309,
+      329.3387174606323,
+      612.8848552703857
+    ],
+    "score": 0.47764989733695984,
+    "prompt_used": "electronic device .",
+    "image_dimensions": [
+      1200,
+      800
+    ],
+    "normalized_bbox": [
+      0.8622806072235107,
+      0.47842541337013245,
+      0.2744489312171936,
+      0.7661060690879822
+    ]
+  },
+  {
+    "image_id": 72,
+    "image_filename": "Image_72.jpeg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      68.42207908630371,
+      635.6914713978767,
+      1376.4175772666931,
+      654.4558256864548
+    ],
+    "score": 0.7212573289871216,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1500,
+      1500
+    ],
+    "normalized_bbox": [
+      0.5044205784797668,
+      0.6419462561607361,
+      0.9176117181777954,
+      0.43630388379096985
+    ]
+  },
+  {
+    "image_id": 72,
+    "image_filename": "Image_72.jpeg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      0.2165660262107849,
+      1380.3002759814262,
+      548.2349842786789,
+      118.44433844089508
+    ],
+    "score": 0.4010260999202728,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1500,
+      1500
+    ],
+    "normalized_bbox": [
+      0.18288937211036682,
+      0.9596816301345825,
+      0.36548998951911926,
+      0.07896289229393005
+    ]
+  },
+  {
+    "image_id": 65,
+    "image_filename": "Image_65.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      30.942901968955994,
+      139.15157544612885,
+      679.6655505895615,
+      1192.2659349441528
+    ],
+    "score": 0.8254295587539673,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      750,
+      1334
+    ],
+    "normalized_bbox": [
+      0.4943675696849823,
+      0.5511878132820129,
+      0.9062207341194153,
+      0.8937525749206543
+    ]
+  },
+  {
+    "image_id": 27,
+    "image_filename": "Image_27.jpg",
+    "category_id": -1,
+    "category_name": "furniture",
+    "bbox": [
+      95.73910027742386,
+      23.78450834751129,
+      959.5202139616013,
+      1360.4037945270538
+    ],
+    "score": 0.869989812374115,
+    "prompt_used": "furniture .",
+    "image_dimensions": [
+      1122,
+      1436
+    ],
+    "normalized_bbox": [
+      0.5129226446151733,
+      0.49024122953414917,
+      0.8551873564720154,
+      0.9473564028739929
+    ]
+  },
+  {
+    "image_id": 177,
+    "image_filename": "Image_177.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      60.96782684326172,
+      126.83810234069824,
+      507.6732635498047,
+      223.61014366149902
+    ],
+    "score": 0.8731468319892883,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      640,
+      480
+    ],
+    "normalized_bbox": [
+      0.49188196659088135,
+      0.4971732795238495,
+      0.7932394742965698,
+      0.4658544659614563
+    ]
+  },
+  {
+    "image_id": 97,
+    "image_filename": "Image_97.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      87.48202323913574,
+      164.6889387369156,
+      1454.5994758605957,
+      765.9194943904877
+    ],
+    "score": 0.902563750743866,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1600,
+      1066
+    ],
+    "normalized_bbox": [
+      0.509238600730896,
+      0.5137417316436768,
+      0.9091246724128723,
+      0.7184985876083374
+    ]
+  },
+  {
+    "image_id": 119,
+    "image_filename": "Image_119.jpg",
+    "category_id": -1,
+    "category_name": "animal",
+    "bbox": [
+      244.1488037109375,
+      1.0255343616008759,
+      1484.18896484375,
+      1458.4081383943558
+    ],
+    "score": 0.8000430464744568,
+    "prompt_used": "animal .",
+    "image_dimensions": [
+      2048,
+      1463
+    ],
+    "normalized_bbox": [
+      0.48156410455703735,
+      0.4991316497325897,
+      0.7247016429901123,
+      0.9968613386154175
+    ]
+  },
+  {
+    "image_id": 122,
+    "image_filename": "Image_122.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      7.41485595703125,
+      70.13568878173828,
+      1012.6290283203125,
+      616.7417907714844
+    ],
+    "score": 0.8951113820075989,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1024,
+      768
+    ],
+    "normalized_bbox": [
+      0.5016888380050659,
+      0.49284711480140686,
+      0.9888955354690552,
+      0.8030492067337036
+    ]
+  },
+  {
+    "image_id": 126,
+    "image_filename": "Image_126.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      42.19851493835449,
+      249.33364391326904,
+      1517.9913520812988,
+      815.1476383209229
+    ],
+    "score": 0.9120797514915466,
+    "prompt_used": "vehicle .",
+    "image_dimensions": [
+      1600,
+      1200
+    ],
+    "normalized_bbox": [
+      0.5007463693618774,
+      0.5474228858947754,
+      0.9487445950508118,
+      0.679289698600769
+    ]
+  },
+  {
+    "image_id": 179,
+    "image_filename": "Image_179.jpg",
+    "category_id": -1,
+    "category_name": "vehicle",
+    "bbox": [
+      102.41109848022461,
+      63.57600688934326,
+      482.2061538696289,
+      292.90918350219727
+    ],
+    "score": 0.9004086852073669,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      640,
+      480
+    ],
+    "normalized_bbox": [
+      0.5367408990859985,
+      0.4375637471675873,
+      0.7534471154212952,
+      0.6102274656295776
+    ]
+  },
+  {
+    "image_id": 179,
+    "image_filename": "Image_179.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      587.316809296608,
+      189.01663273572922,
+      10.962923765182495,
+      27.988033890724182
+    ],
+    "score": 0.41752099990844727,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      640,
+      480
+    ],
+    "normalized_bbox": [
+      0.9262472987174988,
+      0.42293885350227356,
+      0.01712956838309765,
+      0.05830840393900871
+    ]
+  },
+  {
+    "image_id": 179,
+    "image_filename": "Image_179.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      615.4347229003906,
+      188.5129702091217,
+      10.180816650390625,
+      28.35317373275757
+    ],
+    "score": 0.42147114872932434,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      640,
+      480
+    ],
+    "normalized_bbox": [
+      0.969570517539978,
+      0.42226991057395935,
+      0.01590752601623535,
+      0.059069111943244934
+    ]
+  },
+  {
+    "image_id": 179,
+    "image_filename": "Image_179.jpg",
+    "category_id": -1,
+    "category_name": "human",
+    "bbox": [
+      284.1778087615967,
+      159.68507766723633,
+      65.71706771850586,
+      160.25585174560547
+    ],
+    "score": 0.39250293374061584,
+    "prompt_used": "human . vehicle .",
+    "image_dimensions": [
+      640,
+      480
+    ],
+    "normalized_bbox": [
+      0.4953692853450775,
+      0.49961042404174805,
+      0.1026829183101654,
+      0.3338663578033447
+    ]
+  },
+  {
+    "image_id": 51,
+    "image_filename": "Image_51.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      580.6310729980469,
+      432.4141797423363,
+      761.6757202148438,
+      540.1454401016235
+    ],
+    "score": 0.6933786273002625,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      2048,
+      1365
+    ],
+    "normalized_bbox": [
+      0.46946725249290466,
+      0.5146424174308777,
+      0.3719119727611542,
+      0.39571094512939453
+    ]
+  },
+  {
+    "image_id": 51,
+    "image_filename": "Image_51.jpg",
+    "category_id": -1,
+    "category_name": "plant",
+    "bbox": [
+      1294.2330322265625,
+      407.0185258984566,
+      570.6240234375,
+      514.7981956601143
+    ],
+    "score": 0.6757386922836304,
+    "prompt_used": "plant .",
+    "image_dimensions": [
+      2048,
+      1365
+    ],
+    "normalized_bbox": [
+      0.7712622284889221,
+      0.48675283789634705,
+      0.2786250114440918,
+      0.377141535282135
+    ]
+  },
+  {
+    "image_id": 62,
+    "image_filename": "Image_62.png",
+    "category_id": -1,
+    "category_name": "animal animal",
+    "bbox": [
+      904.1793098151684,
+      237.17908948659897,
+      283.9268236756325,
+      433.7097507715225
+    ],
+    "score": 0.47364750504493713,
+    "prompt_used": "animal . animal .",
+    "image_dimensions": [
+      1524,
+      730
+    ],
+    "normalized_bbox": [
+      0.6864453554153442,
+      0.6219643354415894,
+      0.18630369007587433,
+      0.5941229462623596
+    ]
+  },
+  {
+    "image_id": 62,
+    "image_filename": "Image_62.png",
+    "category_id": -1,
+    "category_name": "animal animal",
+    "bbox": [
+      1152.3982158601284,
+      382.4660052359104,
+      310.03215247392654,
+      297.1366545557976
+    ],
+    "score": 0.48306047916412354,
+    "prompt_used": "animal . animal .",
+    "image_dimensions": [
+      1524,
+      730
+    ],
+    "normalized_bbox": [
+      0.8578833937644958,
+      0.7274442911148071,
+      0.20343317091464996,
+      0.40703651309013367
+    ]
+  },
+  {
+    "image_id": 62,
+    "image_filename": "Image_62.png",
+    "category_id": -1,
+    "category_name": "animal animal",
+    "bbox": [
+      42.861573457717896,
+      0.7214188575744629,
+      591.9666377305984,
+      684.7029453516006
+    ],
+    "score": 0.459786593914032,
+    "prompt_used": "animal . animal .",
+    "image_dimensions": [
+      1524,
+      730
+    ],
+    "normalized_bbox": [
+      0.22233916819095612,
+      0.46996286511421204,
+      0.38842955231666565,
+      0.9379492402076721
+    ]
+  },
+  {
+    "image_id": 62,
+    "image_filename": "Image_62.png",
+    "category_id": -1,
+    "category_name": "animal animal",
+    "bbox": [
+      606.3712930977345,
+      95.59485167264938,
+      324.5126003623009,
+      585.7419437170029
+    ],
+    "score": 0.44736188650131226,
+    "prompt_used": "animal . animal .",
+    "image_dimensions": [
+      1524,
+      730
+    ],
+    "normalized_bbox": [
+      0.5043488144874573,
+      0.5321449637413025,
+      0.21293477714061737,
+      0.8023862242698669
+    ]
+  }
+]

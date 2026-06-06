@@ -1,0 +1,25 @@
+{
+  "generation_date": "2026-06-06T01:03:16.824759",
+  "model_used": "GroundingDINO_SwinB",
+  "inference_parameters": {
+    "box_threshold": 0.35,
+    "text_threshold": 0.25,
+    "device": "cpu"
+  },
+  "dataset_info": {
+    "total_images_processed": 60,
+    "total_detections": 104,
+    "failed_images": 0,
+    "category_distribution": {
+      "vehicle": 31,
+      "electronic device": 5,
+      "human": 14,
+      "container": 1,
+      "furniture": 26,
+      "plant": 13,
+      "animal": 10,
+      "animal animal": 4
+    },
+    "prompt_strategy": "variable_prompts"
+  }
+}
